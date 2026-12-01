@@ -22,3 +22,8 @@ All notable changes to this project are documented here. The format follows
 - Entrypoint is `/usr/local/bin/shellcheck` (root-owned, 0555), user `65532:0`,
   `WORKDIR /mnt`, so `podman run --rm -v .:/mnt:ro,z -w /mnt <image> a.sh` works.
 - `image-contract` check: the binary against a clean fixture.
+
+### Fixed
+
+- `.sdlc/bin/sdlc` is sdlc's current bootstrap again: cosign comes from Red Hat's hardened image on registry.access.redhat.com, never ghcr.io (a2130).
+
